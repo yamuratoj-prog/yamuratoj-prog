@@ -10,4 +10,4 @@ Computer Engineering and Software student (4th year, L.N. Gumilyov Eurasian Nati
 
 ### Skills
 
-![Skills](https://skillicons.dev/icons?i=python,sklearn,pandas,numpy,fastapi,docker,git,mongodb)
+![Skills](https://skillicons.dev/icons?i=python,sklearn,fastapi,docker,git,mongodb)
