@@ -1,6 +1,6 @@
 ## Hi, I'm Yermurat 👋
 
-Computer Engineering and Software student (4th year, L.N. Gumilyov Eurasian National University, graduating 2027) focused on machine learning and the backend around it. I like training models and turning them into working APIs. Currently looking for an ML / Python internship that I can combine with my studies.
+Computer Engineering and Software student (4th year, L.N. Gumilyov Eurasian National University, graduating 2027) focused on machine learning and the backend around it. I like training models and turning them into working APIs. 
 
 - 🔭 Working on: breast cancer classification model served via FastAPI + Docker
 - 🌱 Learning: scikit-learn, pandas, PyTorch, SQL
