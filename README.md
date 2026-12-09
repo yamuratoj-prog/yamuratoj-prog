@@ -6,7 +6,7 @@ Computer Engineering and Software student (4th year, L.N. Gumilyov Eurasian Nati
 -  Learning: scikit-learn, pandas, PyTorch, SQL
 -  Also built: Movie Booking API (FastAPI, MongoDB, Docker), IoT water flow dashboard (ESP8266, Node.js)
 -  Based in Astana, Kazakhstan
--  Reach me on [LinkedIn](https://www.linkedin.com/in/ermurat-zhuman-21a154327/) or at jyato@bk.ru
+-  Reach me on [LinkedIn](https://www.linkedin.com/in/ermurat-zhuman-21a154327/) or at yamuratoj@gmail.com
 
 ### Skills
 
